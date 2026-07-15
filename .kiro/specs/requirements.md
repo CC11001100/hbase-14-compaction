@@ -1,8 +1,8 @@
-# 需求：{{TOPIC_TITLE}}
+# 需求：Compaction 合并
 
 ## 目标
 
-本仓库用动画演示 HBase 知识点「{{TOPIC_TITLE}}」的执行过程，帮助用户直观理解。
+本仓库用动画演示 HBase 知识点「Compaction 合并」的执行过程，帮助用户直观理解。
 
 ## 用户故事
 

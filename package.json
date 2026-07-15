@@ -1,5 +1,5 @@
 {
-  "name": "hbase-template",
+  "name": "hbase-14-compaction",
   "private": true,
   "version": "0.0.0",
   "type": "module",
